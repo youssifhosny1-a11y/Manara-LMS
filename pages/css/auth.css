@@ -1,0 +1,31 @@
+/* auth screens + account menu */
+.auth{display:grid;grid-template-columns:1.05fr 1fr;min-height:100vh}
+.auth-side{background:var(--brand);color:#F2EFE3;padding:56px 64px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
+.auth-ring{position:absolute;right:-120px;bottom:-140px;width:420px;height:420px;border-radius:50%;border:1px solid rgba(255,255,255,.18);box-shadow:0 0 0 60px rgba(255,255,255,.05),0 0 0 130px rgba(255,255,255,.04)}
+.auth-main{display:grid;place-items:center;padding:48px 40px}
+.auth-card{width:100%;max-width:400px}
+.auth-error{background:#FBEDE9;border:1px solid #F0C9BF;color:#9A3A25;border-radius:12px;padding:11px 14px;font-size:13px;margin-bottom:16px}
+.auth-field-error{color:#B0432B;font-size:12px}
+.auth-link{color:var(--brand);font-weight:500;text-decoration:underline;text-underline-offset:3px}
+.auth-or{display:flex;align-items:center;gap:12px;margin:18px 0}
+.auth-or div{flex:1;height:1px;background:var(--line)}
+.auth-demo{display:flex;align-items:center;gap:8px;margin-top:20px;font-size:12.5px;color:var(--muted)}
+.auth-demo button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 12px;font-size:12px;cursor:pointer}
+.auth-demo button:hover{border-color:var(--brand)}
+.pw{position:relative}
+.pw .input{padding-right:64px}
+.pw-toggle{position:absolute;right:10px;top:50%;transform:translateY(-50%);border:0;background:none;color:var(--muted);font-size:12.5px;cursor:pointer}
+.btn:disabled{opacity:.6;cursor:default}
+.pillnav a{padding:7px 14px;border-radius:999px;color:var(--ink2);cursor:pointer}
+button.chip{font:inherit}
+.avbtn{width:34px;height:34px;border:0;cursor:pointer;font:inherit;font-weight:600}
+.usermenu{position:relative}
+.usermenu .menu{position:absolute;right:0;top:46px;min-width:220px;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 14px 40px rgba(20,30,20,.14);padding:8px;z-index:50;display:flex;flex-direction:column}
+.usermenu .menu a,.usermenu .menu button{padding:9px 12px;border-radius:9px;font-size:13.5px;text-align:left;border:0;background:none;cursor:pointer;color:var(--ink)}
+.usermenu .menu a:hover,.usermenu .menu button:hover{background:var(--paper)}
+.usermenu .who{padding:8px 12px 10px;border-bottom:1px solid var(--line2);margin-bottom:6px;display:flex;flex-direction:column;gap:2px;font-size:12.5px;color:var(--muted)}
+.usermenu .who strong{color:var(--ink);font-size:14px}
+.usermenu .who em{font-style:normal;font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--brand)}
+@media(max-width:900px){.auth{grid-template-columns:1fr}.auth-side{display:none}}
+
+[hidden]{display:none!important}
