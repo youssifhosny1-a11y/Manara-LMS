@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <title>Explore courses · Manara</title>
+    <link rel="stylesheet" href="/css/fonts.css" />
+    <link rel="stylesheet" href="/css/app.css" />
+    <link rel="stylesheet" href="/css/auth.css" />
+    <link rel="stylesheet" href="/css/extra.css" />
+  </head>
+  <body data-access="public" data-nav="/home.html" class="">
+    <header id="site-header"></header>
+    <main id="app">
+      <section class="hero"><div class="wrap hero-grid"><div>
+        <p class="eyebrow">Manara · learn by doing</p>
+        <h1 class="display" style="margin-top:14px">Skills that move<br/>your career <em>forward</em>.</h1>
+        <p class="lede" style="margin-top:18px">Short, practical courses taught by working professionals. Every lesson ends with a graded quiz, and every finished course gives you a certificate.</p>
+        <form class="searchbar" id="search-form" role="search"><span class="ic">⌕</span><input id="q" type="search" placeholder="Search courses, skills or instructors" autocomplete="off"/><button class="btn" type="submit">Search</button></form>
+        <div class="tagrow" id="popular"></div>
+        <div class="metarow" id="stats" style="margin-top:24px;gap:22px;font-size:12.5px"></div>
+      </div>
+      <aside class="card" style="padding:20px" id="continue"></aside></div></section>
+      <section class="section" id="courses"><div class="wrap">
+        <div class="sechead"><div><p class="eyebrow">Courses</p><h2 class="h2" style="margin-top:8px" id="grid-title">All courses</h2></div><button class="btn btn-ghost btn-sm" id="clear" hidden>Clear filters</button></div>
+        <div class="grid-3" id="grid"></div>
+      </div></section>
+      <section class="section" id="skills" style="padding-top:6px"><div class="wrap"><div class="card" style="padding:30px 32px;background:#FBFAF5">
+        <div class="sechead" style="margin-bottom:18px"><div><p class="eyebrow">Skills</p><h2 class="h2" style="margin-top:8px;font-size:28px">What you pick up along the way</h2></div><span class="small muted">Each course lists the skills it covers</span></div>
+        <div class="tagrow" id="skill-list" style="gap:9px"></div></div></div></section>
+      <section class="section" style="padding-top:0"><div class="wrap"><div class="card" style="padding:34px;display:flex;align-items:center;justify-content:space-between;gap:30px;background:var(--brand);color:#F2EFE3;border:0">
+        <div><h2 class="h2" style="color:#fff">Teach on Manara</h2><p style="margin-top:8px;color:#CFE0D5;font-size:14.5px;max-width:56ch">Build a course, add lessons and quizzes, and track every student who enrolls. You keep 85% of each sale.</p></div>
+        <a class="btn btn-accent btn-lg" id="teach-cta" href="/course-builder.html">Start a course</a></div></div></section>
+    </main>
+    <footer id="site-footer"></footer>
+    <script type="module" src="/js/layout.js"></script>
+    <script type="module" src="/js/home.js"></script>
+  </body>
+</html>

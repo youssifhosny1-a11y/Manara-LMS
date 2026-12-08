@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <title>Create account · Manara</title>
+    <link rel="stylesheet" href="/css/fonts.css" />
+    <link rel="stylesheet" href="/css/app.css" />
+    <link rel="stylesheet" href="/css/auth.css" />
+    <link rel="stylesheet" href="/css/extra.css" />
+  </head>
+  <body data-access="guest">
+    <div id="app">
+<div class="auth"><aside class="auth-side"><div class="auth-ring"></div><a class="brand" style="color:#F4F1E6" href="/home.html"><span class="mark" style="background:#F4F1E6;color:var(--brand)">م</span>manara</a><div style="position:relative;max-width:26ch"><div style="font-family:var(--serif);font-size:40px;line-height:1.1">Learn the thing. Then prove it.</div><p style="margin-top:16px;font-size:14.5px;color:#CFE0D5">Every course ends with a graded quiz and a certificate. No subscriptions, no filler.</p></div><div class="small" style="color:#8FAE9D">Cairo, Egypt · 2026</div></aside><main class="auth-main"><div class="auth-card"><div class="pillnav" style="margin-bottom:26px;display:inline-flex"><span class="on">Create account</span><a href="/login.html">Sign in</a></div><h1 class="h2" style="margin-bottom:6px">Start learning today</h1><p class="small muted" style="margin-bottom:24px">One account for courses, quizzes and certificates.</p><form id="register-form" novalidate=""><div class="auth-error" id="form-error" role="alert" hidden=""></div><div class="field"><label>I am joining as</label><div style="display:flex;gap:8px"><button type="button" data-role="student" class="chip on" style="flex:1;justify-content:center;padding:10px;cursor:pointer;text-transform:capitalize">student</button><button type="button" data-role="instructor" class="chip" style="flex:1;justify-content:center;padding:10px;cursor:pointer;text-transform:capitalize">instructor</button></div></div><div class="field"><label for="name">Full name <span class="req">*</span></label><input id="name" class="input" autoComplete="name"/><div class="auth-field-error" data-error="name" hidden=""></div></div><div class="field"><label for="email">Email <span class="req">*</span></label><input id="email" class="input" type="email" autoComplete="email"/><div class="auth-field-error" data-error="email" hidden=""></div></div><div class="field"><label for="phone">Phone</label><input id="phone" class="input" type="tel" autoComplete="tel" placeholder="+20 100 000 0000"/><div class="auth-field-error" data-error="phone" hidden=""></div></div><div class="field"><label for="password">Password <span class="req">*</span></label><input id="password" class="input" type="password" autoComplete="new-password"/><div class="auth-field-error" data-error="password" hidden=""></div><div class="small muted" id="pw-hint">At least 8 characters, one number.</div></div><button class="btn btn-block btn-lg" id="submit" style="margin-top:8px">Create account</button></form><div class="auth-or"><div></div><span class="small muted">or</span><div></div></div><button type="button" class="btn btn-block btn-ghost" id="google">Continue with Google</button><p class="small muted" style="margin-top:18px;text-align:center">By creating an account you agree to the Terms and the Privacy Policy.</p></div></main></div>
+    </div>
+    <script type="module" src="/js/layout.js"></script>
+    <script type="module" src="/js/register.js"></script>
+  </body>
+</html>
