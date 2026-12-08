@@ -1,0 +1,16 @@
+{
+ "name": "manara-lms",
+ "version": "1.0.0",
+ "description": "Front-end for the Manara LMS (HTML pages only)",
+ "main": "index.js",
+ "type": "module",
+ "scripts": {
+  "dev": "node --watch index.js"
+ },
+ "keywords": [],
+ "author": "Youssef Hosny",
+ "license": "ISC",
+ "dependencies": {
+  "express": "^5.3.0"
+ }
+}
